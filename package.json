@@ -1,0 +1,8 @@
+{
+  "name": "mapa-estatus-pantallas-historial",
+  "version": "1.0.0",
+  "description": "Módulo de historial de caídas de pantallas (muestra)",
+  "main": "historialCaidas.js",
+  "license": "ISC",
+  "dependencies": { "express": "^5.0.0", "mssql": "^11.0.0" }
+}
